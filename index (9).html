@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111013">
+  <meta name="description" content="porno.pro.ciné — galerie vidéo adulte gratuite, réservée aux personnes majeures.">
+  <title>porno.pro.ciné — cinéma adulte</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+    <div class="age-card">
+      <div class="mark">P</div>
+      <span class="eyebrow">Accès réservé · 18+</span>
+      <h2 id="ageTitle">Vous avez 18 ans ou plus&nbsp;?</h2>
+      <p>Ce site est réservé aux adultes. En entrant, vous confirmez être majeur·e dans votre pays et acceptez de voir uniquement des contenus légaux et consensuels.</p>
+      <div class="actions"><button class="btn primary" id="acceptAge">Oui, entrer</button><button class="btn ghost" id="leaveSite">Non, quitter</button></div>
+      <small>L’âge n’est pas vérifié par un document ici. Le propriétaire reste responsable de ses publications.</small>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="playerModal" aria-hidden="true">
+    <div class="modal-card"><button class="close" data-close="playerModal" aria-label="Fermer">×</button><video id="player" controls playsinline></video><div class="modal-copy"><span class="eyebrow">Lecture · 18+</span><h2 id="playerTitle"></h2><p id="playerDescription"></p><button class="btn danger" id="reportVideo">Signaler ce contenu</button></div></div>
+  </div>
+
+  <header class="topbar wrap"><a class="brand" href="#top"><span class="mark">P</span><b>porno<span>.pro</span>.ciné</b></a><nav><a href="#selection">Sélection</a><a href="#rules">Responsabilité</a><button class="btn primary small" id="ownerButton">Espace propriétaire</button></nav></header>
+
+  <main id="top">
+    <section class="hero wrap"><div><span class="eyebrow coral">La sélection adulte, autrement</span><h1>Le cinéma<br><em>après minuit.</em></h1><p class="lead">Une vitrine vidéo gratuite avec une présentation éditoriale claire, une lecture directe et un accès responsable.</p><div class="actions"><a class="btn primary" href="#selection">Voir la sélection →</a><a class="btn ghost" href="#rules">Nos règles</a></div><p class="note">18+ uniquement · consentement · respect des lois locales</p></div><div class="hero-art"><span class="issue">ISSUE 001 / 2026</span><span class="orb">▶</span><div><span class="eyebrow">Direction éditoriale</span><strong>Des images qui<br>restent en tête.</strong></div></div></section>
+    <section class="trust wrap"><article><span>01 / ACCÈS</span><b>Réservé aux majeurs</b><p>Une confirmation d’âge est demandée avant toute lecture.</p></article><article><span>02 / GRATUIT</span><b>Sans abonnement</b><p>Les visiteurs regardent les publications sans paiement.</p></article><article><span>03 / RESPECT</span><b>Consentement d’abord</b><p>Chaque publication doit être légale, consensuelle et signalable.</p></article></section>
+    <section class="section wrap" id="selection"><div class="section-head"><div><span class="eyebrow">La programmation</span><h2>À voir maintenant</h2></div><p>Les exemples ci-dessous peuvent être remplacés depuis l’espace propriétaire de démonstration.</p></div><div class="gallery" id="gallery"></div></section>
+    <section class="section rules wrap" id="rules"><div><span class="eyebrow">Avant de publier</span><h2>Une plateforme gratuite, pas une zone sans règles.</h2></div><div class="rule-copy"><p>Publiez uniquement des contenus légaux, consensuels, dont vous détenez les droits et qui respectent les lois applicables. Utilisez le bouton de signalement pour attirer l’attention sur un contenu problématique.</p><p class="muted">Cette version GitHub Pages fonctionne côté navigateur. Pour un vrai stockage multi-visiteurs, des statistiques serveur et une authentification robuste, utilisez la version complète du projet.</p></div></section>
+  </main>
+
+  <aside class="owner-panel hidden" id="ownerPanel"><div class="owner-header"><div><span class="eyebrow">Espace propriétaire</span><h2>La salle de contrôle.</h2></div><button class="close" id="closeOwner" aria-label="Fermer">×</button></div><div id="ownerContent"></div></aside>
+  <footer class="footer wrap"><div class="brand"><span class="mark">P</span><b>porno<span>.pro</span>.ciné</b></div><p>Version statique de démonstration pour GitHub Pages. Le propriétaire reste responsable de la conformité de ses publications.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
